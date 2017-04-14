@@ -1,0 +1,1 @@
+If you want to test some functions before using this module in your applications you can use the `test.js` file located in the root folder of the module and then run the file in your terminal with the command `node ./test.js`
