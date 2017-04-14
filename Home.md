@@ -1,4 +1,4 @@
-#lociDB
+# lociDB
 
 Small and simple noSQL-like database module for NodeJS and Electron applications.
 
