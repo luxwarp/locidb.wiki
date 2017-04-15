@@ -1,3 +1,11 @@
+## v0.1.4 (in progress)
+**Added:**
+* dropTable() - Lets you drop/delete a specific table if it exists.
+* dropRows() - Lets you drop/delete all rows in a table that matches a key and value.
+**Fix**
+* Typo in readme.md
+* Added link to change log in readme.md.
+
 ## v0.1.3
 **Bugfix:**
 * Fixed typo in file readme.md
