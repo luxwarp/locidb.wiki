@@ -38,6 +38,17 @@ This function will get all rows in a table matching key and a value as an array 
 
 Returns an array of objects if any matching is found. Otherwise a string with error message.
 
+## dropRows(tblName, key, value)
+**tblName** - String of the table you want to delete rows in.
+
+**key** - String of what key you wish to match value
+
+**value** - String of what value you want to match key.
+
+Drop/delete specific rows in a table. Eg. dropRows("users", "name", "Mikael"); to drop/delete all users in a table that has a key name and the value is Mikael.
+
+Returns a number of total rows deleted. If no rows is deleted it returns a error string.
+
 ## dropTable(tblName)
 **tblName** - String of the table you want to drop/delete.
 
