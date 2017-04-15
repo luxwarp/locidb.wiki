@@ -27,10 +27,6 @@ Returns an array of objects that is found in the table.
 
 Returns an array of all tables that are existing.
 
-## dropAll()
-
-Deletes all tables that are existing. **USE AT YOUR OWN RISK**
-
 ## getRows(tblName, key, value)
 **tblName** - String of the table name eg. "users", "settings" etc.
 
@@ -40,4 +36,13 @@ Deletes all tables that are existing. **USE AT YOUR OWN RISK**
 
 This function will get all rows in a table matching key and a value as an array of objects.
 
-Returns an array of objects if any matching is found. Otherwise an string with error message.
+Returns an array of objects if any matching is found. Otherwise a string with error message.
+
+## dropTable(tblName)
+**tblName** - String of the table you want to drop/delete.
+
+Drop/Deletes a specific table. **USE AT YOUR OWN RISK**
+
+## dropAll()
+
+Drop/Deletes all tables that are existing. **USE AT YOUR OWN RISK**
