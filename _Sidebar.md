@@ -8,3 +8,5 @@
 [Functions](https://github.com/mmcarlsson/locidb/wiki/Functions)
 
 [Testing](https://github.com/mmcarlsson/locidb/wiki/Testing)
+
+[Change log](https://github.com/mmcarlsson/locidb/wiki/Change-log)
