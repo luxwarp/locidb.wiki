@@ -47,7 +47,7 @@ Returns an array of objects if any matching is found. Otherwise a string with er
 
 Drop/delete specific rows in a table. Eg. dropRows("users", "name", "Mikael"); to drop/delete all users in a table that has a key name and the value is Mikael.
 
-Returns a number of total rows deleted. If no rows is deleted it returns a error string.
+Returns a number of total rows deleted.
 
 ## dropTable(tblName)
 **tblName** - String of the table you want to drop/delete.
