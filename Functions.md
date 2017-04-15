@@ -32,7 +32,7 @@ Returns an array of all tables that are existing.
 
 **key** - String of what key you wish to search for.
 
-**value** - String of what value you want the key to have
+**value** - What value you want the key to have
 
 This function will get all rows in a table matching key and a value as an array of objects.
 
