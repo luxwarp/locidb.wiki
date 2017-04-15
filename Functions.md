@@ -43,7 +43,7 @@ Returns an array of objects if any matching is found. Otherwise a string with er
 
 **key** - String of what key you wish to match value
 
-**value** - String of what value you want to match key.
+**value** - Value you want to match key.
 
 Drop/delete specific rows in a table. Eg. dropRows("users", "name", "Mikael"); to drop/delete all users in a table that has a key name and the value is Mikael.
 
