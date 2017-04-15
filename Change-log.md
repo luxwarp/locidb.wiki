@@ -2,6 +2,7 @@
 **Added:**
 * dropTable() - Lets you drop/delete a specific table if it exists.
 * dropRows() - Lets you drop/delete all rows in a table that matches a key and value.
+
 **Fix**
 * Typo in readme.md
 * Added link to change log in readme.md.
