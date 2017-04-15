@@ -30,3 +30,14 @@ Returns an array of all tables that are existing.
 ## dropAll()
 
 Deletes all tables that are existing. **USE AT YOUR OWN RISK**
+
+## getRows(tblName, key, value)
+**tblName** - String of the table name eg. "users", "settings" etc.
+
+**key** - String of what key you wish to search for.
+
+**value** - String of what value you want the key to have
+
+This function will get all rows in a table matching key and a value as an array of objects.
+
+Returns an array of objects if any matching is found. Otherwise an string with error message.
