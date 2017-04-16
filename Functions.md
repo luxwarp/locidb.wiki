@@ -5,7 +5,7 @@ lociDB has alot of smart functions to help you set, get, insert and drop data.
 
 **object** - An object you wish to set to table, eg. var user = {name: "mikael", city: "Gothenburg", age: 17}
 
-This function will overwrite any existing content in the table. If you want to insert and object on the last row use the function **insert(tblName, object)** instead.
+This function will overwrite any existing content in the table. If you want to insert an object on the last row use the function **insert(tblName, object)** instead.
 
 Returns only an error as a string if something went wrong.
 
