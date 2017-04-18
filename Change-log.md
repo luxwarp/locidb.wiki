@@ -1,3 +1,8 @@
+## v0.1.5
+**Fix:**
+* Some minor changes in syntax. 
+* Fix of typo in readme.md
+
 ## v0.1.4
 **Added:**
 * dropTable() - Lets you drop/delete a specific table if it exists.
