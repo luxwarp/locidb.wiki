@@ -1,3 +1,6 @@
+## v0.1.6
+* Fixed typo in readme.md.
+
 ## v0.1.5
 **Fix:**
 * Some minor changes in syntax. 
