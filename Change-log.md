@@ -1,3 +1,16 @@
+## v0.2.0
+**Added:**
+* countRows() - This will return how many rows there is in a table. Returns false if no table exist or is empty.
+
+**Fix:**
+* get() returns false if table dont exist or is empty.
+* getRows() returns false if no matching is found.
+* listTables() returns false if no tables are found.
+* dropRows() returns false if table dont exist.
+* dropTable() returns false if table dont exist.
+* dropAll() returns false if no tables exist.
+* Typo in readme.md.
+
 ## v0.1.6
 * Fixed typo in readme.md.
 
