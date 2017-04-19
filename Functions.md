@@ -21,11 +21,16 @@ Returns only an error as a string if something went wrong.
 ## get(tblName)
 **tblName** - String of the table name eg. "users", "settings" etc.
 
-Returns an array of objects that is found in the table.
+Returns an array of objects that is found in the table. Returns false if table dont exist or is empty.
+
+## countRows(tblName)
+**tblName** - String of the table name eg. "users", "settings" etc.
+
+This will return how many rows there is in a table as a number. Returns false if no table exist or is empty.
 
 ## listTables()
 
-Returns an array of all tables that are existing.
+Returns an array of all tables that are existing. Returns false if no tables are found.
 
 ## getRows(tblName, key, value)
 **tblName** - String of the table name eg. "users", "settings" etc.
@@ -36,7 +41,7 @@ Returns an array of all tables that are existing.
 
 This function will get all rows in a table matching key and a value as an array of objects.
 
-Returns an array of objects if any matching is found. Otherwise a string with error message.
+Returns an array of objects if any matching is found. Returns false if no matching is found.
 
 ## dropRows(tblName, key, value)
 **tblName** - String of the table you want to delete rows in.
@@ -47,12 +52,12 @@ Returns an array of objects if any matching is found. Otherwise a string with er
 
 Drop/delete specific rows in a table. Eg. dropRows("users", "name", "Mikael"); to drop/delete all users in a table that has a key name and the value is Mikael.
 
-Returns a number of total rows deleted.
+Returns a number of total rows deleted. Returns false if table dont exists.
 
 ## dropTable(tblName)
 **tblName** - String of the table you want to drop/delete.
 
-Drop/Deletes a specific table. **USE AT YOUR OWN RISK**
+Drop/Deletes a specific table. Returns false if table dont exist. **USE AT YOUR OWN RISK**
 
 ## dropAll()
 
