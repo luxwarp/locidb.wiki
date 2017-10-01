@@ -1,1 +1,1 @@
-License MIT © Copyright 2017 Mikael Carlsson <mikael.m.carlsson@gmail.com> http://webumin.com
+License MIT © Copyright 2017 Mikael Carlsson <mikael.m.carlsson@gmail.com> http://mikaelcarlsson.info
