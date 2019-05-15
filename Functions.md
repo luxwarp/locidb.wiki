@@ -1,4 +1,4 @@
-lociDB has alot of smart functions to help you set, get, insert and drop data.
+lociDB has a lot of smart functions to help you set, get, insert and drop data.
 
 ## set(tblName, object)
 **tblName** - String of the table name eg. "users", "settings" etc.
@@ -7,8 +7,6 @@ lociDB has alot of smart functions to help you set, get, insert and drop data.
 
 This function will overwrite any existing content in the table. If you want to insert an object on the last row use the function **insert(tblName, object)** instead.
 
-Returns only an error as a string if something went wrong.
-
 ## insert(tblName, object)
 **tblName** - String of the table name eg. "users", "settings" etc.
 
@@ -16,12 +14,10 @@ Returns only an error as a string if something went wrong.
 
 This function will insert the object on the last row in the table. Will NOT overwrite any existing data.
 
-Returns only an error as a string if something went wrong.
-
 ## get(tblName)
 **tblName** - String of the table name eg. "users", "settings" etc.
 
-Returns an array of objects that is found in the table. Returns false if table dont exist or is empty.
+Returns an array of objects that are found in the table. Returns false if the table doesn't exist or is empty.
 
 ## countRows(tblName)
 **tblName** - String of the table name eg. "users", "settings" etc.
@@ -46,19 +42,20 @@ Returns an array of objects if any matching is found. Returns false if no matchi
 ## dropRows(tblName, key, value)
 **tblName** - String of the table you want to delete rows in.
 
-**key** - String of what key you wish to match value
+**key** - String of what key you wish to match the value
 
 **value** - Value you want to match key.
 
 Drop/delete specific rows in a table. Eg. dropRows("users", "name", "Mikael"); to drop/delete all users in a table that has a key name and the value is Mikael.
 
-Returns a number of total rows deleted. Returns false if table dont exists.
+Returns a number of total rows deleted. Returns false if table doesn't exists.
 
 ## dropTable(tblName)
 **tblName** - String of the table you want to drop/delete.
 
-Drop/Deletes a specific table. Returns false if table dont exist. **USE AT YOUR OWN RISK**
+Drop/Deletes a specific table. Returns false if the table doesn't exist. **USE AT YOUR OWN RISK**
 
 ## dropAll()
 
 Drop/Deletes all tables that are existing. **USE AT YOUR OWN RISK**
+Returns true if the delete was done or false if nothing was deleted.
