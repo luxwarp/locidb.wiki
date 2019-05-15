@@ -1,1 +1,1 @@
-License MIT © Copyright 2017 Mikael Carlsson <mikael.m.carlsson@gmail.com> http://mikaelcarlsson.info
+License ISC © Copyright 2019 Mikael Luxwarp Carlsson <mikael.m.carlsson@gmail.com> https://luxwarp.info
