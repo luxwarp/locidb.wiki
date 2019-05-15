@@ -1,3 +1,10 @@
+## Version 0.2.1
+**Changes:**
+* All code is now styled as standardJS.
+* Updated links in files to my new website https://luxwarp.info.
+* Change of license to ISC instead of MIT.
+* Fix of some typos and comments.
+
 ## v0.2.0
 **Added:**
 * countRows() - This will return how many rows there is in a table. Returns false if no table exist or is empty.
