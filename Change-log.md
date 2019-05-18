@@ -2,7 +2,7 @@
 **Changes:**
 
 * lociDB database folder is now saved at users default appData folder instead of the application root folder.
-* You can also decide you self where to store it and what name it should have. See [wiki functions](https://github.com/luxwarp/locidb/wiki/Functions)
+* You can also decide you self where to store it and what name it should have. See [wiki usage](https://github.com/luxwarp/locidb/wiki/Usage)
 * Fix of some typos and styling.
 
 # Remember that you need to move your current table files from old location to the new one if you are changing the destination in your code.
