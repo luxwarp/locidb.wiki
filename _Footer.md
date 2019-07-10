@@ -1,1 +1,1 @@
-License ISC © Copyright 2019 Mikael Luxwarp Carlsson <mikael.m.carlsson@gmail.com> https://luxwarp.info
+License ISC © Copyright 2019 Mikael Luxwarp Carlsson mikael.m.carlsson@gmail.com https://luxwarp.info
