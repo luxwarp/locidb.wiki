@@ -1,3 +1,11 @@
+## v1.0.0
+
+**Fixes**
+ * Update of links to codeiolo.org instead of luxwarp.info.
+
+**Changes**
+ * Code is now styled with eslint and prettier.
+
 ## Version: 0.2.2
 **Changes:**
 
